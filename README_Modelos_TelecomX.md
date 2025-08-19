@@ -89,4 +89,4 @@ pip install pandas matplotlib seaborn scikit-learn xgboost
 
 ## 🚀 Autor
 
-Ricardo – Estudiante de Programación y Ciencia de Datos
+Ricardo Miranda – Estudiante de Programación y Ciencia de Datos en Alura Latam
